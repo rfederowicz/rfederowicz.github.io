@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fdd78b8bd572c94985f239b4b2398fa9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 10px; left: 10px; width: 340px;
+            z-index:9999; font-size:14px;
+            background: rgba(255,255,255,0.9); padding:10px; border-radius:10px;">
+<b>cpk & adamów-wieś, nad dolinką 6.</b> <br> możliwe korytarze podejść.<br>
+zaznaczone strefy: teoretyczne korytarze w osi projektowanych pasów.<br>
+nie są to oficjalne procedury ani osie podejść. <br>
+rafał federowicz, rafal@federowicz.eu
+</div>
+    
+            <div class="folium-map" id="map_fdd78b8bd572c94985f239b4b2398fa9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fdd78b8bd572c94985f239b4b2398fa9 = L.map(
+                "map_fdd78b8bd572c94985f239b4b2398fa9",
+                {
+                    center: [52.077361499999995, 20.539861000000002],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6fc3eca9eddfd39459fcc4b695399603 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            var marker_e5dbf8f28de50a0dacbb088dc6a6f373 = L.marker(
+                [52.130556, 20.483611],
+                {}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            var icon_a28b0f12745336a35b2ab71580d06e05 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "plane", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_e5dbf8f28de50a0dacbb088dc6a6f373.setIcon(icon_a28b0f12745336a35b2ab71580d06e05);
+        
+    
+        var popup_d10d209e34264c537e273fce5682f8d7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_21e7b7213e6d7be6a046c1196967af89 = $(`<div id="html_21e7b7213e6d7be6a046c1196967af89" style="width: 100.0%; height: 100.0%;">Planowany CPK</div>`)[0];
+            popup_d10d209e34264c537e273fce5682f8d7.setContent(html_21e7b7213e6d7be6a046c1196967af89);
+        
+
+        marker_e5dbf8f28de50a0dacbb088dc6a6f373.bindPopup(popup_d10d209e34264c537e273fce5682f8d7)
+        ;
+
+        
+    
+    
+            marker_e5dbf8f28de50a0dacbb088dc6a6f373.bindTooltip(
+                `<div>
+                     cpk
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_957bbb6865a21e117254a689f499818d = L.marker(
+                [52.022527, 20.608561],
+                {}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            var icon_ecf231776aa406b5e189280f4d8704de = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_957bbb6865a21e117254a689f499818d.setIcon(icon_ecf231776aa406b5e189280f4d8704de);
+        
+    
+        var popup_c9965394aab78d882aba0ae68ad6ecd0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4da395f5e4994655a0e79a65e6f2a53c = $(`<div id="html_4da395f5e4994655a0e79a65e6f2a53c" style="width: 100.0%; height: 100.0%;">Adamów-Wieś (ul. Nad Dolinką — przybliż.)</div>`)[0];
+            popup_c9965394aab78d882aba0ae68ad6ecd0.setContent(html_4da395f5e4994655a0e79a65e6f2a53c);
+        
+
+        marker_957bbb6865a21e117254a689f499818d.bindPopup(popup_c9965394aab78d882aba0ae68ad6ecd0)
+        ;
+
+        
+    
+    
+            marker_957bbb6865a21e117254a689f499818d.bindTooltip(
+                `<div>
+                     adamów-wieś<br>
+		     nad dolinką 6
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_44c14e1f8d3e58be1cc87100637a9a37 = L.polyline(
+                [[52.130556, 20.483611], [52.022527, 20.608561]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": "5,5", "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            var polygon_1a23f0c6528b7a383af214218138c509 = L.polygon(
+                [[52.14857401801802, 20.483611], [52.1350605045045, 20.483611], [52.114790234234235, 20.849546236776746], [52.168844288288284, 20.849546236776746]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": null, "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            polygon_1a23f0c6528b7a383af214218138c509.bindTooltip(
+                `<div>
+                     podejście wschodnie 1
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var polygon_d509ea64091be68948c738ac1ea1deee = L.polygon(
+                [[52.14857401801802, 20.483611], [52.1350605045045, 20.483611], [52.114790234234235, 20.117675763223254], [52.168844288288284, 20.117675763223254]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": null, "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            polygon_d509ea64091be68948c738ac1ea1deee.bindTooltip(
+                `<div>
+                     podejście zachodnie 1
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var polygon_60a7e7cc33e2ce84623f71d54f5817b4 = L.polygon(
+                [[52.126051495495496, 20.483611], [52.11253798198198, 20.483611], [52.09226771171171, 20.849361301400208], [52.14632176576576, 20.849361301400208]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": null, "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            polygon_60a7e7cc33e2ce84623f71d54f5817b4.bindTooltip(
+                `<div>
+                     podejście wschodnie 2
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var polygon_941e2ffc8d8f9db06b20d36702445f33 = L.polygon(
+                [[52.126051495495496, 20.483611], [52.11253798198198, 20.483611], [52.09226771171171, 20.11786069859979], [52.14632176576576, 20.11786069859979]],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": null, "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_fdd78b8bd572c94985f239b4b2398fa9);
+        
+    
+            polygon_941e2ffc8d8f9db06b20d36702445f33.bindTooltip(
+                `<div>
+                     podejście zachodnie 2
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
